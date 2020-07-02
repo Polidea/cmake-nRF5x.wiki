@@ -1,5 +1,3 @@
-# Home
-
 nRF5 CMake is a solution for creating, maintaining and building projects based on [CMake](https://cmake.org/) for the nRF52 Series of SoCs manufactured by [Nordic Semiconductor](https://www.nordicsemi.com/). It consists of CMake scripts, additional utility scripts, CMake files generation system and Continuous Integration infrastructure. We support all SoCs and development boards from the nRF52 Series. nRF5 CMake covers an extensive range of libraries and examples available in the [nRF5 SDK](https://www.nordicsemi.com/Software-and-tools/Software/nRF5-SDK) starting from version 15.3.0. Furthermore, our solution is cross-platform works on Windows, Linux and macOS.
 
 ## What problems we're addressing?
