@@ -12,5 +12,5 @@ Sometimes, you might want to migrate your project to a different SoC from the nR
 
 Before you start using the nRF5 CMake, you should have a general idea how the nRF5 SDK is organized and how its major components are related to each other. In particular, you should know about nrfx drivers, SoftDevice, SDK configuration file and some commonly used libraries like `app_timer`, `app_scheduler`, `nrf_log` etc. If you're new to nRF52 development, follow the official [Getting Started](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fsdk_nrf5_v17.0.0%2Fnrf51_getting_started.html&cp=7_1_1) guide for the nRF5 SDK.
 
-On the other hand, you should be familiar with CMake with an emphasis on so called *Modern CMake* as our CMake script rely heavily on targets and requirement propagation. The [Awesome CMake](https://github.com/onqtam/awesome-cmake) provides a list of great resources for learning CMake.
+On the other hand, you should be familiar with CMake with an emphasis on so called *Modern CMake* as our CMake scripts rely heavily on targets and requirement propagation. The [Awesome CMake](https://github.com/onqtam/awesome-cmake) provides a list of great resources for learning CMake.
 
