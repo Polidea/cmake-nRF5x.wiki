@@ -30,7 +30,7 @@ Opposite to IDEs, nRF5 CMake is not a standalone application but rather a soluti
 
    **IMPORTANT:** This step is required if you want to use nRF5 CMake on Windows since the popular `make` is obviously not natively available. When builing on Windows, we recommend using Ninja. Go to [Ninja](https://ninja-build.org/) page, download a Windows binary and add it to your PATH. Alternatively, you can use `make` available as a package in [Cygwin](https://www.cygwin.com/) or [MSYS2](https://www.msys2.org/) projects. 
 
-# Setting up a project and builing it with nRF5 CMake
+# Setting up a project and building it with nRF5 CMake
 
 Using the nRF5 CMake, we're going to set a up a simple project based on one of the official examples from the nRF5 SDK - the [BSP Example](https://infocenter.nordicsemi.com/topic/sdk_nrf5_v17.0.0/bsp_example.html). We're going to build it for the [nRF52 DK](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52-DK) board with the nRF52832 SoC (PCA10040).
 
@@ -189,11 +189,11 @@ We're going to break down CMake variables defined in this script as well as othe
 
 * `-DNRF5_BOARD=pca10040`
 
-   We specify the nRF52 board we're builing the binary for. In this case it's the nRF52-DK with the nRF52832 SoC. If you have a custom board or you simply do not wish to specify the board, you can use the `NRF5_TARGET` variable, for instance: `-DNRF5_TARGET=nrf52832_xxaa`.
+   We specify the nRF52 board we're building the binary for. In this case it's the nRF52-DK with the nRF52832 SoC. If you have a custom board or you simply do not wish to specify the board, you can use the `NRF5_TARGET` variable, for instance: `-DNRF5_TARGET=nrf52832_xxaa`.
 
 * `-DNRF5_SOFTDEVICE_VARIANT=blank`
 
-   When using nRF5 CMake, you need to specify which SoftDevice is used by your application e.g. S132, S140 etc. Our application does not use SoftDevice at all, so we setting this variable to `blank`.
+   When using nRF5 CMake, you need to specify which SoftDevice is used by your application e.g. S132, S140 etc. Our application does not use SoftDevice at all, so we're setting this variable to `blank`.
 
 * `-DNRF5_SDKCONFIG_PATH=config/pca10040`
 
