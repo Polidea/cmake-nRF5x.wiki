@@ -10,21 +10,21 @@ Opposite to IDEs, nRF5 CMake is not a standalone application but rather a soluti
 
    Go to [GNU Arm Embedded Toolchain Downloads](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) page and download the toolchain meant for your operating system. We recommend using a non-installer version. Extract the archive and save it under easy accessible path.
 
-**2. Install the J-Link Software and Documentation Pack**
+**3. Install the J-Link Software and Documentation Pack**
 
    Go to [J-Link Software and Documentation Pack](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack) page, download the package meant for your operating system and install it.
 
-**3. Download the nRF5 SDK**
+**4. Download the nRF5 SDK**
 
    Go to [nRF5 SDK](https://www.nordicsemi.com/Software-and-tools/Software/nRF5-SDK) page, download it and extract it under a path that is easy to access.
 
    **IMPORTANT:** Be sure to download a version that is supported by the nRF5 CMake. Currently supported versions are 15.3.0 and 16.0.0.
 
-**4. Install nRF Command Line Tools**
+**5. Install nRF Command Line Tools**
 
    Download the [nRF Command Line Tools](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Command-Line-Tools). Its Windows distribution requires you to run an installer. Make sure that `nrfjprog` is added to your PATH variable.
 
-**5. Install the build system you want to use (optional)**
+**6. Install the build system you want to use (optional)**
 
    As you're probably aware, in general, CMake does not build software directly but rather generates input files for build systems like `make` or Ninja. If the desired build system is already installed on your machine, you can skip this step.
 
