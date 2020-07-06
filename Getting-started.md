@@ -38,7 +38,7 @@ Using the nRF5 CMake, we're going to set a up a simple project based on one of t
 
 Let's start by creating a basic project directory structure. Create a new empty directory where we will keep the project files. Let's call it `nrf5_example_bsp`.
 
-Instead of writing code from scratch, copy the `main.c` file of the BSP Example found in your nRF5 SDK in the `examples/peripheral/bsp` directory to the main directory of your project.
+Instead of writing code from scratch, copy the `main.c` file of the BSP Example found in your nRF5 SDK, in the `examples/peripheral/bsp` directory, to the main directory of your project.
 
 Alongside source code, we're going to need 2 more files specific to the nRF52-DK board (PCA10040):
 
