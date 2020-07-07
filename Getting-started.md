@@ -191,7 +191,7 @@ We're going to break down CMake variables defined in this script as well as othe
 
 * `-DNRF5_SOFTDEVICE_VARIANT=blank`
 
-   When using nRF5 CMake, you need to specify which SoftDevice is used by your application e.g. S132, S140 etc. Our application does not use SoftDevice at all, so we're setting this variable to `blank`.
+   When using nRF5 CMake, you need to specify which SoftDevice is used by your application e.g. S132, S140 etc. Our application does not use SoftDevice at all so we're setting this variable to `blank`.
 
 * `-DNRF5_SDKCONFIG_PATH=config/pca10040`
 
@@ -203,11 +203,11 @@ We're going to break down CMake variables defined in this script as well as othe
 
 * `-G "Unix Makefiles"`
 
-   This CMake option tells CMake which build system to generate input files for. If you're using Windows, please specify `"Ninja"` instead.
+   This CMake option tells CMake which build system to generate input files for. If you're using Windows, please specify `"Ninja"` instead (assuming you have it installed).
 
 * `-B build`
 
-   This specifies the CMake build directory where CMake will put the generated input files. IF it doesn't exists, it will be created.
+   This specifies the CMake build directory where CMake will put the generated input files. If it doesn't exists, it will be created.
 
 * `-S .`
 
