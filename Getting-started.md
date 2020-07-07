@@ -101,13 +101,7 @@ Next, we need to call the `nrf5_target()` function available in the `nrf5.cmake`
 nrf5_target(nrf5_example_bsp)
 ```
 
-Finally, we have to link the libraries from the nRF5 SDK which are used in this example. In nRF5 CMake every such library is represented as CMake target. We currently use two types of targets:
-* `OBJECT` - for libraries that consists of at least one source file
-* `INTERFACE` - for libraries that are header-only
-
-Each library target defines its source files, include directories required to use it, compile defines and other libraries it depends on.
-
-Normally, you would link such targets to your executable by using the standard `target_link_libraries()` CMake clause. However, we're going to use an alternative `nrf5_target_link_libraries()` provided by the nRF5 CMake. The reason for doing that will become apparent later.
+Finally, we have to link the libraries from the nRF5 SDK which are used in this example. In nRF5 CMake every such library is represented as CMake target. Normally, you would link such targets to your executable by using the standard `target_link_libraries()` CMake clause. However, we're going to use an alternative `nrf5_target_link_libraries()` provided by the nRF5 CMake. The reason for doing that will become apparent later.
 
 As you can see in the `main.c` source file and by inspecting the SDK configuration file (`sdk_config.h`), the BSP Example utilizes the following libraries:
 * Application error (`app_error`) - commonly used for error-handling
