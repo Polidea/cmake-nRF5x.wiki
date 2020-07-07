@@ -231,3 +231,11 @@ $ ninja
 If you have the nRF52-DK board with the nRF52832 SoC, connect it to the computer and from the `build` directory of your project, build the `flash` target e.g. `make flash` or if you're using Ninja: `ninja flash`.
 
 This should load the binary into your board. You can now verify if the example is functioning correctly.
+
+## What's the next step?
+
+Hopefully, you have learned how to build a simple nRF52 project using the nRF5 CMake. As an exercise, you can create a configuration of this project for the PCA10056 board with the nRF52840 board.
+
+We encourage you to take a look at the `CMakeLists.txt` we provide for the official examples from the nRF5 SDK so they can be built using the nRF5 CMake.
+
+In our opinion the best way to learn nRF5 CMake is learning-by-doing so consider using it for your next nRF52 project or perhaps, try to migrate your existing project.
