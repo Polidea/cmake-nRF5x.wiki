@@ -8,7 +8,7 @@ Opposite to IDEs, nRF5 CMake is not a standalone application but rather a soluti
 
 **2. Download the GNU Arm Embedded Toolchain** 
 
-   Go to [GNU Arm Embedded Toolchain Downloads](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) page and download the toolchain meant for your operating system. We recommend using a non-installer version. Extract the archive and save it under easy accessible path.
+   Go to [GNU Arm Embedded Toolchain Downloads](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) page and download the toolchain meant for your operating system. We recommend using a non-installer version. Extract the archive and save it under an easy accessible path.
 
 **3. Install the J-Link Software and Documentation Pack**
 
@@ -62,9 +62,7 @@ nrf5_example_bsp
 
 Once you have all the tools and the SDK installed, you need to add the nRF5 CMake to your project. The simplest way to do that would be to download the ZIP archive of this repository, extract it and only copy the `cmake` folder from the main repo directory into your project. The `cmake` directory contains all the files you're going to need if you want to setup a new project from scratch.
 
-Alternatively, you can add the nRF5 CMake to your project as a git submodule. The advantage of doing that is the fact that you can conveniently keep the nRF5 CMake up-to-date. If you're not familiar with git submodules, you can read about them here: [Git Tools - Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
-
-This time however, we're just going to copy the `cmake` directory into our project directory. After that, it is supposed to look like this:
+Alternatively, you can add the nRF5 CMake to your project as a git submodule. The advantage of doing that is the fact that you can conveniently keep the nRF5 CMake up-to-date. This time however, we're just going to copy the `cmake` directory into our project directory. After that, it is supposed to look like this:
 
 ```
 nrf5_example_bsp
@@ -153,7 +151,7 @@ nrf5_target_link_libraries(nrf5_example_bsp PRIVATE
 
 ## Generating input files for the build system
 
-Once our `CMakeLists.txt` is complete, we are ready to call CMake on it in order to generate input files for the build system. In order to do that, we need to pass multiple parameters (CMake cache entries) to properly configure the project. Because of that, we recommend that you create a script for that purpose. Depending on your operating system, it can be a Shell or a Batch script.
+Once our `CMakeLists.txt` is complete, we are ready to call CMake on it in order to generate input files for the build system. This will require us to pass multiple parameters (CMake cache entries) to properly configure the project. Because of that, we recommend that you create a script for that purpose. Depending on your operating system, it can be a Shell or a Batch script.
 
 This is a sample Shell script to call CMake for this project:
 
