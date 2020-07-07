@@ -217,7 +217,7 @@ Run the script you created. You should now have the input files in the `build` d
 
 ## Building the project
 
-Once you have the input files for your build system, open a terminal, navigate to the `build` directory and run the build system by `make` or `ninja` depending on which system you chose. If everything went alright, you should see a short summary with the size of your binary:
+Once you have the input files for your build system, open a terminal, navigate to the `build` directory and run the build system by typing `make` or `ninja` depending on which system you chose. If everything went alright, you should see a short summary with the size of your binary:
 
 ```bash
 $ ninja
