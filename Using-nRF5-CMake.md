@@ -1,4 +1,4 @@
-This section provides a more in-depth into insight the inner workings of nRF5 CMake. It's supposed to help you understand how it works so you can make the best use of it. Before proceeding, make sure to read the Getting started section.
+This section provides a more in-depth insight into the inner workings of nRF5 CMake. It's supposed to help you understand how it works so you can make the best use of it. Before proceeding, make sure to read the [Getting started](https://github.com/Polidea/cmake-nRF5x/wiki/Getting-started) section.
 
 The subjects covered in this section are not meant to be read in any particular order. Feel free to learn only what you think is important for you at the moment.
 
