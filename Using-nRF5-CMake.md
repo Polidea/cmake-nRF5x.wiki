@@ -12,7 +12,7 @@ We currently use two types of CMake targets:
 
 You can read about different CMake target types in CMake documentation: [cmake-buildsystem(7)](https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html#object-libraries).
 
-Here is a sample library definition of the widely-used Application Timer found in the `nrf5_app.cmake` script int `cmake` directory:
+Here is a sample library definition of the widely-used Application Timer found in the `nrf5_app.cmake` script in the `cmake` directory:
 ```cmake
 # Application Timer
 add_library(nrf5_app_timer OBJECT EXCLUDE_FROM_ALL
